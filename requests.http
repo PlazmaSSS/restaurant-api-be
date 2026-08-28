@@ -1,0 +1,15 @@
+### 1. Получить все блюда (GET)
+GET http://localhost:8080/api/articles
+Accept: application/json
+
+###
+
+### 2. Создать новое блюдо (POST)
+POST http://localhost:8080/api/articles
+Content-Type: application/json
+
+{
+  "name": "Cevapi (10 kom)",
+  "price": 950.00,
+  "categoryId": 1
+}
